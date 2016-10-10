@@ -14,5 +14,6 @@
 - Backend server
  - handles web server URL differently from ArcGIS Portal URL 
  - send the zipped extensions to front-end
+ - make processes asynchronous
 - Test the app in Windows OS
 - Test the app in prod. environment 
