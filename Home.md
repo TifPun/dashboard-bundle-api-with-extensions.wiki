@@ -1,1 +1,22 @@
-Welcome to the dashboard-bundle-api-with-extensions wiki!
+##Features
+
+###In place
+- Front-end React.js UI
+- Backend Node.js server
+ - receive web server url from front-end
+ - bundle JSAPI with Dashboard extensions
+ - zip the extension bundle 
+
+###To do
+- Front-end UI: 
+ - validate web server url 
+ - show loading UI/progress bar while server is processing
+ - provide UI for downloading the zipped extension bundle
+ - show instructions about how to deploy the extension to web server
+ - disable the Submit button until server finishes zipping 
+- Backend server
+ - handles web server URL differently from ArcGIS Portal URL 
+ - send the zipped extensions to front-end
+ - make processes asynchronous
+- Test the app in Windows OS
+- Test the app in prod. environment 
