@@ -6,6 +6,7 @@
  - receive web server url from front-end
  - bundle JSAPI with Dashboard extensions
  - zip the extension bundle 
+ - provides an endpoint for downloading the zipped bundle
 
 ###To do
 - Front-end UI: 
