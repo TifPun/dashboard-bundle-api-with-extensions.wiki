@@ -7,6 +7,7 @@
  - bundle JSAPI with Dashboard extensions
  - zip the extension bundle 
  - provides an endpoint for downloading the zipped bundle
+ - communicate progress with client continuous using Socket.io
 
 ###To do
 - Front-end UI: 
@@ -16,7 +17,6 @@
  - show instructions about how to deploy the extension to web server
  - disable the Submit button until server finishes zipping 
 - Backend server
- - communicates progress with client continuous using Socket.io
  - handles web server URL differently from ArcGIS Portal URL 
  - send the zipped extensions to front-end
  - make processes asynchronous
