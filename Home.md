@@ -7,7 +7,7 @@
  - bundle JSAPI with Dashboard extensions
  - zip the extension bundle 
  - provides an endpoint for downloading the zipped bundle
- - communicate progress with client continuous using Socket.io
+ - communicate progress with client continuously using Socket.io
 
 ###To do
 - Front-end UI: 
