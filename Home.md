@@ -2,6 +2,7 @@
 
 ###In place
 - Front-end React.js UI
+ - validate web server url 
  - show loading UI/progress bar while server is processing
 - Backend Node.js server
  - receive web server url from front-end
@@ -12,7 +13,6 @@
 
 ###To do
 - Front-end UI: 
- - validate web server url 
  - provide UI for downloading the zipped extension bundle
  - show instructions about how to deploy the extension to web server
  - disable the Submit button until server finishes zipping 
