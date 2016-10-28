@@ -7,6 +7,7 @@
  - show loading UI/progress bar while server is processing
 - Backend Node.js server
  - receive web server url from front-end
+ - handles web server URL differently from ArcGIS Portal URL 
  - bundle JSAPI with Dashboard extensions
  - zip the extension bundle 
  - provides an endpoint for downloading the zipped bundle
@@ -17,7 +18,6 @@
  - provide UI for downloading the zipped extension bundle
  - show instructions about how to deploy the extension to web server
 - Backend server
- - handles web server URL differently from ArcGIS Portal URL 
  - send the zipped extensions to front-end
 - Test the app in Windows OS
 - Test the app in prod. environment 
