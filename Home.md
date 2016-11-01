@@ -19,5 +19,6 @@
  - show instructions about how to deploy the extension to web server
 - Backend server
  - send the zipped extensions to front-end
+ - cancel any ongoing zipping process
 - Test the app in Windows OS
 - Test the app in prod. environment 
