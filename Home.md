@@ -19,5 +19,7 @@
 ###To do
 - Backend server
  - cancel any ongoing zipping process
+ - allow multiple clients to connect and get bundle
 - Test the app in Windows OS
 - Test the app in prod. environment 
+- Test the app in HTTPS server
