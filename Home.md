@@ -23,3 +23,6 @@
 - Test the app in Windows OS
 - Test the app in prod. environment 
 - Test the app in HTTPS server
+
+## Snippets
+- [Creating server using HTTP module vs. Express]()
