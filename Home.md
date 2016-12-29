@@ -13,12 +13,12 @@
  - bundle JSAPI with Dashboard extensions
  - zip the extension bundle 
  - send the zipped extensions to front-end
+ - cancel any ongoing zipping process if client disconnects or if error occurs
  - provides an endpoint for downloading the zipped bundle
  - communicate progress with client continuously using Socket.io
 
 ###To do
 - Backend server
- - cancel any ongoing zipping process
  - allow multiple clients to connect and get bundle
 - Test the app in Windows OS
 - Test the app in prod. environment 
