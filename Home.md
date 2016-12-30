@@ -24,5 +24,5 @@
 - Test the app in prod. environment 
 - Test the app in HTTPS server
 
-## Snippets
-- [Creating server using HTTP module vs. Express](https://github.com/TifPun/dashboard-bundle-api-with-extensions/wiki/Creating-server-using-HTTP-module-vs.-Express)
+## Notes
+- [Code Snippets: Creating server using HTTP module vs. Express](https://github.com/TifPun/dashboard-bundle-api-with-extensions/wiki/Creating-server-using-HTTP-module-vs.-Express)
