@@ -4,3 +4,6 @@ Heroku was selected to host the app on production environment since it provides 
 
 
 - **Environment**
+
+- **Deployment**
+  - https://devcenter.heroku.com/articles/multiple-environments#advanced-linking-local-branches-to-remote-apps
