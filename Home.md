@@ -26,3 +26,4 @@
 
 ## Notes
 - [Code Snippets: Creating server using HTTP module vs. Express](https://github.com/TifPun/dashboard-bundle-api-with-extensions/wiki/Creating-server-using-HTTP-module-vs.-Express)
+- [Code Snippets: notes about deploying the app in Heroku](https://github.com/TifPun/dashboard-bundle-api-with-extensions/wiki/Code-Snippets:-notes-about-deploying-the-app-in-Heroku)
