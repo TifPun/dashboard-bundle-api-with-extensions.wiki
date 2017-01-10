@@ -17,5 +17,5 @@ Heroku was selected to host the app on production environment since it provides 
     - `git push heroku master` // assuming that the code is on master branch and will be pushed to master
     - // A new remote named `heroku` with the master branch will be created on the cloud 
     - If the push needs to come from a non-master branch, call `git push heroku <branchName>:master` instead
-  - When the push is done successfully, the app URL can be found from the Heroku Dashboard and the app can be accessed using the Heroku URL.
+  - When the push is done successfully, the app URL can be found from the Heroku Dashboard and the app can be accessed using the Heroku URL e.g. https://morning-taiga-57506.herokuapp.com/.
   - Ref: https://devcenter.heroku.com/articles/multiple-environments#advanced-linking-local-branches-to-remote-apps
