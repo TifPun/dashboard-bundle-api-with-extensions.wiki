@@ -7,5 +7,14 @@ Heroku was selected to host the app on production environment since it provides 
 - **Environment**
   - React: In this project, the app.js file is generated automatically by browserify. But in order for Heroku to work, make sure the app.js file is not ignored by the .gitignore file, otherwise Heroku will fail at the build process and will report a "module" not found error.
 
+- **Running app locally**
+  - call `heroku local web` and the app can be accessed using http://localhost:5000/
+
 - **Deployment**
-  - https://devcenter.heroku.com/articles/multiple-environments#advanced-linking-local-branches-to-remote-apps
+  - Heroku needs to be installed and config in the machine. When the installation and config are done, code needs to be added and pushed through the command prompt/Terminal. Typically the following Git commands will be called to do the push:
+    - `git add .`
+    - `git commit -m "commit comment"`
+    - `git push heroku master` // assuming that the code is on master branch and will be pushed to master
+    - // A new remote named `heroku` with the master branch will be created on the cloud 
+    - If the push needs to come from a non-master branch, call `git push heroku <branchName>:master` instead
+  - Ref: https://devcenter.heroku.com/articles/multiple-environments#advanced-linking-local-branches-to-remote-apps
