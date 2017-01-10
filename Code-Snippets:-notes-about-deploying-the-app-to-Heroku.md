@@ -1,4 +1,4 @@
-Heroku was selected to host the app on production environment since it provides some level of free hosting of Node.js app. The following are some key changes made to the code/environment to make the app work with Heroku:
+Heroku was selected to host the app on production environment since it provides some level of free hosting of Node.js app. The following are some key changes made to the code/environment to make the app work with Heroku, as well as notes about the deployment process:
 
 - **Code**
   - Node: server needs to be created using `server = app.listen()` instead of `require("http").Server(app);`, otherwise socket.io will not recognize connection from client
