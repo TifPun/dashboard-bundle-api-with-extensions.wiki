@@ -6,6 +6,7 @@ Heroku was selected to host the app on production environment since it provides 
 
 - **Environment**
   - React: In this project, the app.js file is generated automatically by browserify. But in order for Heroku to work, make sure the app.js file is not ignored by the .gitignore file, otherwise Heroku will fail at the build process and will report a "module" not found error.
+  - packson.json: To make sure the client React app is up-to-date when the app runs, the `browserify` function was moved to the `postinstall` script. 
 
 - **Running app locally**
   - call `heroku local web` and the app can be accessed using http://localhost:5000/
